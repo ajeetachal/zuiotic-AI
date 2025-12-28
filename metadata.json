@@ -1,0 +1,7 @@
+{
+  "name": "ZUIOTIC AI - Virtual Fashion Studio",
+  "description": "Premium AI-powered virtual fashion studio for e-commerce brands. Eliminate traditional photoshoots with studio-grade garment manipulation and virtual try-on.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
